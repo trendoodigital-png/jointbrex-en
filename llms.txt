@@ -1,0 +1,30 @@
+# JointBrex Product Guide
+
+> Independent, affiliate-funded information page about JointBrex, a multi-ingredient capsule dietary supplement marketed for joint comfort. Not the manufacturer or seller. Facts checked 28 November 2026.
+
+## Key facts
+- Supplement form: capsules; 2 per day, ideally before a meal with a full glass of water, per the seller.
+- Each bottle contains 60 capsules, about 30 days of use.
+- The seller discloses crustacean shellfish-derived ingredients.
+- No clinical trial on the finished product was located; the sales page's reference list covers ingredients that are not part of the formula.
+- Ingredient amounts are not published online, and the bottle front states "For Pain Relief From Muscle & Joint Injuries."
+- Listed ingredients: Chondroitin Sulfate (Cartilage Compound); Glucosamine Sulfate (Cartilage Compound); Boswellia Extract (Botanical); Turmeric (Botanical); MSM (Supporting Ingredient); Bromelain (Supporting Ingredient)
+- Package prices shown: 2 Bottle $79/bottle (Shipping Added at Checkout), 3 Bottles $69/bottle (FREE US Shipping), 6 Bottles $49/bottle (FREE US Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://jointbrex-en.vercel.app/): overview and product information
+- [Ingredients](https://jointbrex-en.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://jointbrex-en.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://jointbrex-en.vercel.app/#pricing): package options
+- [FAQ](https://jointbrex-en.vercel.app/#faq): 10 questions
+- [Sources](https://jointbrex-en.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://jointbrex-en.vercel.app/privacy-policy/)
+- [Terms of Use](https://jointbrex-en.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://jointbrex-en.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://jointbrex-en.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://jointbrex-en.vercel.app/shipping-policy/)
+- [Refund Policy](https://jointbrex-en.vercel.app/refund-policy/)
